@@ -33,13 +33,20 @@ const CONSEQUENCES = [
 ];
 
 function defaultClients() {
-return Array.from({ length: 10 }, (_, i) => ({
-id: `client-${i + 1}`,
-pin: String(3001 + i),
-label: `Client ${i + 1}`,
-targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"],
-}));
+  return [
+    { id: "client-1", pin: "3001", label: "Client 1", targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"] },
+    { id: "client-2", pin: "3002", label: "Client 2", targets: ["Aggression", "SIB", "Social Inappropriate"] },
+    { id: "client-3", pin: "3003", label: "Client 3", targets: ["Aggression", "Verbal Aggression (threats)", "Combative Language", "Other (put in comments)"] },
+    { id: "client-4", pin: "3004", label: "Client 4", targets: ["Aggression", "Socially Inappropriate", "Other (specify in comments)", "Property destruction"] },
+    { id: "client-5", pin: "3005", label: "Client 5", targets: ["Grabbing", "Biting", "Other (in comments)"] },
+    { id: "client-6", pin: "3006", label: "Client 6", targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"] },
+    { id: "client-7", pin: "3007", label: "Client 7", targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"] },
+    { id: "client-8", pin: "3008", label: "Client 8", targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"] },
+    { id: "client-9", pin: "3009", label: "Client 9", targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"] },
+    { id: "client-10", pin: "3010", label: "Client 10", targets: ["Target behavior 1", "Target behavior 2", "Target behavior 3"] },
+  ];
 }
+
 
 function loadClients() {
 try {
